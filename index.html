@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas 11 RPL - SMK Negeri 1 Teknologi</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon moon"></i>
+        <i class="fas fa-sun sun"></i>
+    </button>
+
+    <!-- Header & Navigation -->
+    <header id="mainHeader">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>Kelas 11 RPL</span>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active">Beranda</a></li>
+                    <li><a href="#about">Tentang Kelas</a></li>
+                    <li><a href="#struktur">Struktur Kelas</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="particles" id="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="typing-text">Kelas 11 Rekayasa Perangkat Lunak</h1>
+                <p data-aos="fade-up" data-aos-delay="300">SMK Negeri 1 Teknologi - Menjadi generasi developer unggul yang siap menghadapi tantangan digital di masa depan.</p>
+                <div class="hero-buttons">
+                    <a href="#struktur" class="btn" data-aos="zoom-in" data-aos-delay="500">
+                        <i class="fas fa-users"></i> Lihat Struktur Kelas
+                    </a>
+                    <a href="#galeri" class="btn btn-outline" data-aos="zoom-in" data-aos-delay="700" style="margin-left: 20px;">
+                        <i class="fas fa-images"></i> Jelajahi Galeri
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Kelas -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Tentang Kelas Kami</h2>
+                <p>Kelas 11 RPL adalah ruang belajar bagi calon-calon developer handal yang siap berkontribusi di dunia teknologi.</p>
+            </div>
+            <div class="about-kelas">
+                <div class="about-text">
+                    <h3 data-aos="fade-right">Kelas 11 RPL - SMK Negeri 1 Teknologi</h3>
+                    <p data-aos="fade-right" data-aos-delay="100">Kami adalah siswa-siswi jurusan Rekayasa Perangkat Lunak angkatan 2024 dengan semangat belajar tinggi di bidang teknologi informasi.</p>
+                    <p data-aos="fade-right" data-aos-delay="200">Di kelas ini, kami belajar berbagai keterampilan teknis seperti pemrograman web, pengembangan aplikasi mobile, manajemen database, dan desain antarmuka pengguna.</p>
+                    <p data-aos="fade-right" data-aos-delay="300">Selain pembelajaran di kelas, kami juga aktif mengikuti berbagai kompetisi IT, workshop, dan proyek nyata untuk mengasah kemampuan.</p>
+                </div>
+                <div class="about-img" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Struktur Organisasi Kelas dengan Swiper -->
+    <section class="struktur-swiper-section">
+        <div class="container">
+            <!-- Animasi DSO Title -->
+            <div class="dso-title-container">
+                <div class="dso-title" id="title2">STRUKTUR</div>
+                <div class="dso-subtitle">by:findsfeed</div>
+            </div>
+            
+            <div class="section-title" data-aos="fade-up">
+                <h2>Struktur Organisasi Kelas</h2>
+                <p>Struktur kepengurusan kelas 11 RPL periode 2024</p>
+                <p><small>Klik foto untuk upload gambar • Klik kartu untuk biodata lengkap</small></p>
+            </div>
+            
+            <!-- Swiper -->
+            <div class="struktur-swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <!-- Ketua Kelas -->
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('miftahul')">
+                        <div class="member-card-swiper ketua" data-member-id="miftahul">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('miftahul')">
+                                <i class="fas fa-crown"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Mis Bilqis</h3>
+                            <div class="member-role-swiper">Wali Kelas</div>
+                            <p class="member-description">"Pendidikan bukan hanya tentang mengisi pikiran, tetapi tentang menyalakan api keingintahuan."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Koordinator Divisi -->
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('tara')">
+                        <div class="member-card-swiper wakil" data-member-id="tara">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('tara')">
+                                <i class="fas fa-heart"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Muhammad Khiyar Azka</h3>
+                            <div class="member-role-swiper">Ketua Kelas</div>
+                            <p class="member-description">"Kepemimpinan yang baik adalah tentang melayani orang lain, bukan dilayani."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('radio')">
+                        <div class="member-card-swiper wakil" data-member-id="radio">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('radio')">
+                                <i class="fas fa-code"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Muhammad Faridz</h3>
+                            <div class="member-role-swiper">WAkil Kelas</div>
+                            <p class="member-description">"Kolaborasi yang baik menghasilkan karya yang luar biasa."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('stephanie')">
+                        <div class="member-card-swiper wakil" data-member-id="stephanie">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('stephanie')">
+                                <i class="fas fa-broadcast-tower"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Alisha Mumtadzah Salsabila</h3>
+                            <div class="member-role-swiper">Sekretaris Kelas</div>
+                            <p class="member-description">"Organisasi yang baik dimulai dari dokumentasi yang rapi."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Anggota Kelas -->
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('sissyana')">
+                        <div class="member-card-swiper anggota" data-member-id="sissyana">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('sissyana')">
+                                <i class="fas fa-user"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Halwa Quinnkhaira</h3>
+                            <div class="member-role-swiper">Bendahara Kelas</div>
+                            <p class="member-description">"Keuangan yang baik adalah dasar dari keberhasilan organisasi."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('kusumaning')">
+                        <div class="member-card-swiper anggota" data-member-id="kusumaning">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('kusumaning')">
+                                <i class="fas fa-user"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Zakariyya Ahmad Jailani</h3>
+                            <div class="member-role-swiper">Kebersihan Kelas</div>
+                            <p class="member-description">"Kebersihan adalah dasar dari kenyamanan dan kesehatan."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('alda')">
+                        <div class="member-card-swiper anggota" data-member-id="alda">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('alda')">
+                                <i class="fas fa-user"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Masturo Hebaq Hereng</h3>
+                            <div class="member-role-swiper">Kebersihan Kelas</div>
+                            <p class="member-description">"Kebersihan adalah dasar dari kenyamanan dan kesehatan."</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('denanda')">
+                        <div class="member-card-swiper anggota" data-member-id="denanda">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('denanda')">
+                                <i class="fas fa-user"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Aufa Abdul Hafizh Syauqi</h3>
+                            <div class="member-role-swiper">Anggota</div>
+                            <p class="member-description">Aktif dalam kegiatan akademik</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('ninda')">
+                        <div class="member-card-swiper anggota" data-member-id="ninda">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('ninda')">
+                                <i class="fas fa-user"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Dafy Idris Nuraprilijal</h3>
+                            <div class="member-role-swiper">Anggota</div>
+                            <p class="member-description">Partisipan aktif dalam kegiatan</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide struktur-slide" onclick="showBiodata('ninda')">
+                        <div class="member-card-swiper anggota" data-member-id="ninda">
+                            <div class="member-avatar-swiper" onclick="event.stopPropagation(); openUploadModal('ninda')">
+                                <i class="fas fa-user"></i>
+                                <div class="upload-overlay-swiper">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="member-name-swiper">Abyan Mulki</h3>
+                            <div class="member-role-swiper">Anggota</div>
+                            <p class="member-description">Partisipan aktif dalam kegiatan</p>
+                            <div class="click-info">Klik untuk lihat biodata lengkap</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Modal -->
+    <div class="upload-modal" id="uploadModal">
+        <div class="upload-modal-content">
+            <button class="upload-close" id="uploadClose">&times;</button>
+            <h3 style="text-align: center; margin-bottom: 30px; color: var(--primary);">Upload Foto Profil</h3>
+            
+            <div class="upload-preview" id="uploadPreview">
+                <i class="fas fa-user"></i>
+            </div>
+            
+            <div class="file-input-container">
+                <label class="file-input-label">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    Pilih Foto
+                    <input type="file" id="memberImage" accept="image/*">
+                </label>
+            </div>
+            
+            <div id="memberInfo" style="text-align: center; margin-bottom: 20px;">
+                <h4 id="memberName" style="color: var(--primary);"></h4>
+                <p id="memberRole" style="color: var(--gray);"></p>
+            </div>
+            
+            <div class="upload-buttons">
+                <button class="btn" onclick="uploadMemberImage()">
+                    <i class="fas fa-upload"></i> Upload
+                </button>
+                <button class="btn btn-danger" onclick="removeMemberImage()">
+                    <i class="fas fa-trash"></i> Hapus
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biodata Modal -->
+    <div class="biodata-modal" id="biodataModal">
+        <div class="biodata-modal-content">
+            <button class="biodata-close" id="biodataClose">&times;</button>
+            
+            <div class="biodata-header">
+                <div class="biodata-avatar" id="biodataAvatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3 id="biodataName">Nama Anggota</h3>
+                <div class="biodata-role" id="biodataRole">Posisi</div>
+            </div>
+            
+            <div class="biodata-body">
+                <div class="biodata-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Jurusan</h4>
+                            <p id="biodataJurusan">Rekayasa Perangkat Lunak</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>NIS</h4>
+                            <p id="biodataNIS">XXXXXX</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Tanggal Lahir</h4>
+                            <p id="biodataTTL">DD/MM/YYYY</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="biodata-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Kontak</h4>
+                            <p id="biodataKontak">+62 8XX XXXX XXXX</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p id="biodataEmail">email@example.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Alamat</h4>
+                            <p id="biodataAlamat">Alamat lengkap</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="biodata-description">
+                    <h4><i class="fas fa-info-circle"></i> Deskripsi & Tanggung Jawab</h4>
+                    <p id="biodataDescription">Deskripsi lengkap tentang anggota dan tanggung jawabnya dalam organisasi kelas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Message -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Galeri Kegiatan -->
+    <section id="galeri" class="gallery-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Galeri Kegiatan Kelas</h2>
+                <p>Dokumentasi momen-momen berharga selama pembelajaran di kelas 11 RPL</p>
+            </div>
+            
+            <!-- Upload Controls -->
+            <div class="upload-container" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="gallery-title">Upload Gambar Baru</h3>
+                <form class="upload-form" id="uploadForm">
+                    <div class="form-group">
+                        <label for="imageTitle">Judul Gambar</label>
+                        <input type="text" id="imageTitle" placeholder="Masukkan judul gambar..." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="imageDescription">Deskripsi</label>
+                        <textarea id="imageDescription" rows="3" placeholder="Deskripsikan gambar..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="imageUpload">Pilih Gambar</label>
+                        <div class="file-input-container">
+                            <label class="file-input-label">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                Pilih File Gambar
+                                <input type="file" id="imageUpload" accept="image/*" required>
+                            </label>
+                        </div>
+                        <small>Format yang didukung: JPG, PNG, GIF (Maksimal 5MB)</small>
+                    </div>
+                    
+                    <div id="imagePreview" class="upload-preview" style="display: none;">
+                        <img id="previewImage" class="preview-image" src="" alt="Preview">
+                        <div class="preview-info">
+                            <p id="previewFileName"></p>
+                            <p id="previewFileSize"></p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-controls">
+                        <button type="submit" class="btn">
+                            <i class="fas fa-upload"></i> Upload Gambar
+                        </button>
+                        <button type="button" class="btn btn-danger" onclick="clearUploadForm()">
+                            <i class="fas fa-times"></i> Batal
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-container" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="gallery-title">Dokumentasi Kegiatan</h3>
+                
+                <!-- Gallery Controls -->
+                <div class="gallery-controls">
+                    <button class="btn" onclick="showAllImages()">
+                        <i class="fas fa-th"></i> Semua Gambar
+                    </button>
+                    <button class="btn" onclick="filterRecentImages()">
+                        <i class="fas fa-clock"></i> Terbaru
+                    </button>
+                    <button class="btn btn-danger" onclick="clearAllImages()" id="clearAllBtn">
+                        <i class="fas fa-trash-alt"></i> Hapus Semua
+                    </button>
+                </div>
+                
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery items will be loaded here -->
+                </div>
+                
+                <!-- Empty state -->
+                <div class="empty-gallery" id="emptyGallery" style="display: none;">
+                    <i class="fas fa-images"></i>
+                    <h3>Belum ada gambar di galeri</h3>
+                    <p>Upload gambar pertama Anda menggunakan form di atas!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-code"></i> Kelas 11 RPL
+                    </div>
+                    <p>Kelas 11 Rekayasa Perangkat Lunak di SMK Negeri 1 Teknologi. Berfokus pada pengembangan perangkat lunak dan solusi digital inovatif.</p>
+                    <div class="social-icons">
+                        <a href="#" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-instagram"></i></a>
+                        <a href="#" data-aos="zoom-in" data-aos-delay="200"><i class="fab fa-github"></i></a>
+                        <a href="#" data-aos="zoom-in" data-aos-delay="300"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" data-aos="zoom-in" data-aos-delay="400"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> Tentang Kelas</a></li>
+                        <li><a href="#struktur"><i class="fas fa-chevron-right"></i> Struktur Kelas</a></li>
+                        <li><a href="#galeri"><i class="fas fa-chevron-right"></i> Galeri</a></li>
+                        <li><a href="#kontak"><i class="fas fa-chevron-right"></i> Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontak Kami</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Teknologi No. 123, Kota Teknologi</p>
+                    <p><i class="fas fa-phone"></i> (021) 5555-1234</p>
+                    <p><i class="fas fa-envelope"></i> kelas11rpl@smkn1tekno.sch.id</p>
+                    <p><i class="fas fa-user-tie"></i> Wali Kelas: Bapak Ahmad S.T., M.Kom.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Kelas 11 RPL - SMK Negeri 1 Teknologi. Semua hak dilindungi.</p>
+                <p>Dibuat dengan <i class="fas fa-heart" style="color: #f72585;"></i> oleh siswa kelas 11 RPL</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Member Details -->
+    <div class="modal" id="memberModal">
+        <div class="modal-content" id="modalContent">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <!-- Modal content will be inserted here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- Gallery Image Modal -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="gallery-modal-content">
+            <button class="gallery-modal-close" id="galleryModalClose">&times;</button>
+            <img class="gallery-modal-img" id="galleryModalImg" src="" alt="">
+            <div class="gallery-modal-caption" id="galleryModalCaption"></div>
+        </div>
+    </div>
+
+    <!-- Toast Message -->
+    <div class="toast" id="toast"></div>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+<script src="scripts.js"></script>
+</body>
+</html>
